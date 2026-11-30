@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
-- `2026-11-21` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Coucou for Android 0.6.0: start a Claude Code session from…](https://github.com/Louis-CFM/coucou/pull/1133)
-- `2026-11-20` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Tests: the chat PDF test gets its own temp folder (flaky on…](https://github.com/Louis-CFM/coucou/pull/1134)
-- `2026-11-19` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [CI only: Android 0.6.0 (do not merge)](https://github.com/Rhytam23/coucou/pull/33)
-- `2026-11-19` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Docs: Android links and Versions rows point to 0.5.0](https://github.com/Louis-CFM/coucou/pull/1098)
-- `2026-11-19` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix accessibility and robustness issues from the page audit](https://github.com/Rhytam23/kolam-2/pull/4)
-- `2026-11-18` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [feat(client): switch the student dashboard to the new theme…](https://github.com/vicharanashala/spurti/pull/243)
+- `2026-11-30` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add unit tests for the settings parser and a repository…](https://github.com/Rhytam23/WinDock/pull/4)
+- `2026-11-30` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add issue template config and a pull request labeler](https://github.com/Rhytam23/WinDock/pull/3)
+- `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Run the backend on Vercel (+ Neon Postgres) so the app stops…](https://github.com/PRANAV1740/pashupehchan/pull/10)
+- `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [WS8: API contract check, resilience tests, demo readiness and…](https://github.com/PRANAV1740/pashupehchan/pull/9)
+- `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [WS7: consent-scoped cooperative/MSME dashboard, worklist and…](https://github.com/PRANAV1740/pashupehchan/pull/8)
+- `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [WS6: bounded offline capture with exactly-once sync](https://github.com/PRANAV1740/pashupehchan/pull/7)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
