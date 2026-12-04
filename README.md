@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
+- `2026-12-03` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [CI: the Mac build runs on a pull request only when Mac files…](https://github.com/Louis-CFM/coucou/pull/1140)
 - `2026-11-30` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [docs: guide for adding the judge demo account to the live…](https://github.com/PRANAV1740/pashupehchan/pull/11)
 - `2026-11-30` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add unit tests for the settings parser and a repository…](https://github.com/Rhytam23/WinDock/pull/4)
 - `2026-11-30` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add issue template config and a pull request labeler](https://github.com/Rhytam23/WinDock/pull/3)
 - `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Run the backend on Vercel (+ Neon Postgres) so the app stops…](https://github.com/PRANAV1740/pashupehchan/pull/10)
 - `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [WS8: API contract check, resilience tests, demo readiness and…](https://github.com/PRANAV1740/pashupehchan/pull/9)
-- `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [WS7: consent-scoped cooperative/MSME dashboard, worklist and…](https://github.com/PRANAV1740/pashupehchan/pull/8)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
