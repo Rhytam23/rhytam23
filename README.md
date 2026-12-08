@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
-- `2026-12-03` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [CI: the Mac build runs on a pull request only when Mac files…](https://github.com/Louis-CFM/coucou/pull/1140)
-- `2026-11-30` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [docs: guide for adding the judge demo account to the live…](https://github.com/PRANAV1740/pashupehchan/pull/11)
-- `2026-11-30` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add unit tests for the settings parser and a repository…](https://github.com/Rhytam23/WinDock/pull/4)
-- `2026-11-30` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add issue template config and a pull request labeler](https://github.com/Rhytam23/WinDock/pull/3)
-- `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Run the backend on Vercel (+ Neon Postgres) so the app stops…](https://github.com/PRANAV1740/pashupehchan/pull/10)
-- `2026-11-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [WS8: API contract check, resilience tests, demo readiness and…](https://github.com/PRANAV1740/pashupehchan/pull/9)
+- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add forecast core: per-type lag stats and deadline advice](https://github.com/Rhytam23/to-do/pull/69)
+- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Rank open tasks into a Do first order](https://github.com/Rhytam23/to-do/pull/70)
+- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Suggest the earlier task when a new title repeats](https://github.com/Rhytam23/to-do/pull/65)
+- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Allow entering a finish date after the fact](https://github.com/Rhytam23/to-do/pull/64)
+- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add task start date, defaulting to the entry time](https://github.com/Rhytam23/to-do/pull/63)
+- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Suggest a priority when none is chosen](https://github.com/Rhytam23/to-do/pull/66)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
