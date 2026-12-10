@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
+- `2026-12-10` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Accessibility follow-ups: practice hint leak, reader retry…](https://github.com/Rhytam23/kolam-2/pull/5)
 - `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Remove dead code and duplicated date and error helpers](https://github.com/Rhytam23/to-do/pull/93)
 - `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add forecast core: per-type lag stats and deadline advice](https://github.com/Rhytam23/to-do/pull/69)
 - `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Rank open tasks into a Do first order](https://github.com/Rhytam23/to-do/pull/70)
 - `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Suggest the earlier task when a new title repeats](https://github.com/Rhytam23/to-do/pull/65)
 - `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Allow entering a finish date after the fact](https://github.com/Rhytam23/to-do/pull/64)
-- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add task start date, defaulting to the entry time](https://github.com/Rhytam23/to-do/pull/63)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
