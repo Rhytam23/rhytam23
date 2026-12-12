@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
-- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [macOS: more of the Android phone link (chat, tasks, memory…](https://github.com/Louis-CFM/coucou/pull/1353)
-- `2026-12-10` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Accessibility follow-ups: practice hint leak, reader retry…](https://github.com/Rhytam23/kolam-2/pull/5)
-- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Remove dead code and duplicated date and error helpers](https://github.com/Rhytam23/to-do/pull/93)
-- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add forecast core: per-type lag stats and deadline advice](https://github.com/Rhytam23/to-do/pull/69)
-- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Rank open tasks into a Do first order](https://github.com/Rhytam23/to-do/pull/70)
-- `2026-12-08` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Suggest the earlier task when a new title repeats](https://github.com/Rhytam23/to-do/pull/65)
+- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Make the login rate limiter atomic](https://github.com/Rhytam23/to-do/pull/96)
+- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Stop Google sign-in from linking to password accounts](https://github.com/Rhytam23/to-do/pull/95)
+- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Warn when task lists are cut at 1000 items](https://github.com/Rhytam23/to-do/pull/94)
+- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Show each due reminder to one tab only](https://github.com/Rhytam23/to-do/pull/106)
+- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Equalise forgot-password response timing](https://github.com/Rhytam23/to-do/pull/105)
+- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Make password reset links single-use under concurrency](https://github.com/Rhytam23/to-do/pull/104)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
