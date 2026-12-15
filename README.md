@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
+- `2026-12-15` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [fix(client): stop pinned nav chip truncating the student name](https://github.com/vicharanashala/spurti/pull/251)
 - `2026-12-13` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Write imported tasks in parallel batches](https://github.com/Rhytam23/to-do/pull/110)
 - `2026-12-13` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Accept .xlsx files in the task import](https://github.com/Rhytam23/to-do/pull/108)
 - `2026-12-13` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Memory: the background digest no longer spends the user's…](https://github.com/Louis-CFM/coucou/pull/1358)
 - `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Make the login rate limiter atomic](https://github.com/Rhytam23/to-do/pull/96)
 - `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Stop Google sign-in from linking to password accounts](https://github.com/Rhytam23/to-do/pull/95)
-- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Warn when task lists are cut at 1000 items](https://github.com/Rhytam23/to-do/pull/94)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
