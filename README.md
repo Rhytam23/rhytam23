@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
+- `2026-12-21` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Remove the graphify entry from .gitignore](https://github.com/Rhytam23/to-do/pull/112)
 - `2026-12-19` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Android 0.7.0: winter theme, year recap, Mochi's room, agent…](https://github.com/Louis-CFM/coucou/pull/1350)
 - `2026-12-15` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [fix(client): stop pinned nav chip truncating the student name](https://github.com/vicharanashala/spurti/pull/251)
 - `2026-12-13` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Write imported tasks in parallel batches](https://github.com/Rhytam23/to-do/pull/110)
 - `2026-12-13` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Accept .xlsx files in the task import](https://github.com/Rhytam23/to-do/pull/108)
 - `2026-12-13` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Memory: the background digest no longer spends the user's…](https://github.com/Louis-CFM/coucou/pull/1358)
-- `2026-12-11` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Make the login rate limiter atomic](https://github.com/Rhytam23/to-do/pull/96)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
