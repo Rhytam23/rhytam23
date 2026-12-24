@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
-- `2026-12-22` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Send mail through Resend and stop logging reset links](https://github.com/Rhytam23/to-do/pull/113)
-- `2026-12-21` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Remove the graphify entry from .gitignore](https://github.com/Rhytam23/to-do/pull/112)
-- `2026-12-19` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Android 0.7.0: winter theme, year recap, Mochi's room, agent…](https://github.com/Louis-CFM/coucou/pull/1350)
-- `2026-12-15` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [fix(client): stop pinned nav chip truncating the student name](https://github.com/vicharanashala/spurti/pull/251)
-- `2026-12-13` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Write imported tasks in parallel batches](https://github.com/Rhytam23/to-do/pull/110)
-- `2026-12-13` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Accept .xlsx files in the task import](https://github.com/Rhytam23/to-do/pull/108)
+- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix a test that fails as root and correct the known-bugs notes](https://github.com/Rhytam23/Automated-Malware-Triage-Enrichment-Pipeline/pull/1)
+- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix Week 5 Question 5, which could not run](https://github.com/Rhytam23/IITM-Python-Grpa/pull/2)
+- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Name the run and distance menus for screen readers](https://github.com/Rhytam23/ccn/pull/3)
+- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix npm test on newer Node versions](https://github.com/Rhytam23/Crash-to-Care/pull/2)
+- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Update dependencies with known vulnerabilities](https://github.com/Rhytam23/asia101/pull/1)
+- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Update dependencies with known vulnerabilities](https://github.com/Rhytam23/eviq-ai/pull/4)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
