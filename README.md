@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
+- `2026-12-27` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [android: hide the year recap until the year holds 3 days of…](https://github.com/Louis-CFM/coucou/pull/1392)
+- `2026-12-27` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Android 0.7.1: the year recap as an animated story, light and…](https://github.com/Louis-CFM/coucou/pull/1378)
+- `2026-12-27` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Android winter theme: no switch, snowman, splash greetings…](https://github.com/Louis-CFM/coucou/pull/1377)
+- `2026-12-27` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Restore the visualizer, which was cut off mid-file](https://github.com/Rhytam23/geometric-resonance-ultra/pull/2)
 - `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix a test that fails as root and correct the known-bugs notes](https://github.com/Rhytam23/Automated-Malware-Triage-Enrichment-Pipeline/pull/1)
 - `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix Week 5 Question 5, which could not run](https://github.com/Rhytam23/IITM-Python-Grpa/pull/2)
-- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Name the run and distance menus for screen readers](https://github.com/Rhytam23/ccn/pull/3)
-- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix npm test on newer Node versions](https://github.com/Rhytam23/Crash-to-Care/pull/2)
-- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Update dependencies with known vulnerabilities](https://github.com/Rhytam23/asia101/pull/1)
-- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Update dependencies with known vulnerabilities](https://github.com/Rhytam23/eviq-ai/pull/4)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
