@@ -34,12 +34,12 @@ Flashcards from plain `Question:: Answer` lines, linked notes with backlinks, 13
 
 ## ⚡ Recent Merged PRs
 <!--ACTIVITY:START-->
-- `2026-12-27` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [android: hide the year recap until the year holds 3 days of…](https://github.com/Louis-CFM/coucou/pull/1392)
-- `2026-12-27` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Android 0.7.1: the year recap as an animated story, light and…](https://github.com/Louis-CFM/coucou/pull/1378)
-- `2026-12-27` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Android winter theme: no switch, snowman, splash greetings…](https://github.com/Louis-CFM/coucou/pull/1377)
-- `2026-12-27` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Restore the visualizer, which was cut off mid-file](https://github.com/Rhytam23/geometric-resonance-ultra/pull/2)
-- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix a test that fails as root and correct the known-bugs notes](https://github.com/Rhytam23/Automated-Malware-Triage-Enrichment-Pipeline/pull/1)
-- `2026-12-23` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Fix Week 5 Question 5, which could not run](https://github.com/Rhytam23/IITM-Python-Grpa/pull/2)
+- `2026-12-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Join teams through Google sign-in and shareable invitations](https://github.com/Rhytam23/to-do/pull/152)
+- `2026-12-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Reject a second completion of the same task on one day](https://github.com/Rhytam23/to-do/pull/149)
+- `2026-12-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Show suggestion reasons in quick-add and tidy the preview](https://github.com/Rhytam23/to-do/pull/156)
+- `2026-12-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Add confidence and reason to list and priority suggestions](https://github.com/Rhytam23/to-do/pull/154)
+- `2026-12-29` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Infer list and priority when a task is added](https://github.com/Rhytam23/to-do/pull/151)
+- `2026-12-28` <img src='assets/merge.svg' width='16' height='16' alt='merged'/> [Separate task persistence, queries and dashboard…](https://github.com/Rhytam23/to-do/pull/143)
 <!--ACTIVITY:END-->
 
 ## 📂 Top Contributed Repos
